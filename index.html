@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wenkai Dong</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --subtext: #4b5563;
+      --line: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #eff6ff, #ffffff);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 40px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      line-height: 1.2;
+    }
+
+    .hero .subtitle {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      color: var(--subtext);
+    }
+
+    .hero .intro {
+      margin-top: 20px;
+      max-width: 760px;
+      color: var(--subtext);
+    }
+
+    .links {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      color: var(--text);
+      background: #fff;
+      transition: 0.2s ease;
+    }
+
+    .button:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .button.primary {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .button.primary:hover {
+      opacity: 0.92;
+      color: white;
+    }
+
+    .section {
+      margin-top: 28px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .section h2 {
+      margin-top: 0;
+      margin-bottom: 14px;
+      font-size: 1.4rem;
+    }
+
+    .section p {
+      margin: 0 0 14px 0;
+      color: var(--subtext);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: #1d4ed8;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .project {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      background: #fcfdff;
+    }
+
+    .project h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.08rem;
+    }
+
+    .project p {
+      margin: 0 0 10px 0;
+      color: var(--subtext);
+      font-size: 0.98rem;
+    }
+
+    .project a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .project a:hover {
+      text-decoration: underline;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0 0;
+      color: var(--subtext);
+    }
+
+    footer {
+      text-align: center;
+      color: #6b7280;
+      font-size: 0.95rem;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding: 28px 22px;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .project-list,
+      .two-column {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1>Wenkai Dong</h1>
+      <p class="subtitle">
+        PhD Student in Computer Science · University of Hawaii at Manoa
+      </p>
+      <p class="intro">
+        I am a PhD student in Computer Science at the University of Hawaii at Manoa.
+        My research interests include vector databases, agent optimization, semantic query processing,
+        and LLM-based systems. I am broadly interested in building efficient and intelligent systems
+        for data management and AI workflows.
+      </p>
+
+      <div class="links">
+        <a class="button primary" href="https://github.com/dongw-netize" target="_blank">GitHub</a>
+        <a class="button" href="mailto:your_email@example.com">Email</a>
+        <a class="button" href="#">CV</a>
+        <a class="button" href="#">Google Scholar</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Research Interests</h2>
+      <p>
+        My current work focuses on the intersection of data systems and AI systems,
+        especially how large language models and agentic systems can be made more efficient,
+        reliable, and practical in real-world pipelines.
+      </p>
+      <div class="tags">
+        <span class="tag">Vector Databases</span>
+        <span class="tag">Agent Optimization</span>
+        <span class="tag">LLM Systems</span>
+        <span class="tag">Semantic Query Processing</span>
+        <span class="tag">Database Systems</span>
+        <span class="tag">Multi-Agent Workflows</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project">
+          <h3>Project 1</h3>
+          <p>
+            A short description of your project. You can explain what problem it solves,
+            what methods it uses, and why it matters.
+          </p>
+          <a href="https://github.com/dongw-netize" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project">
+          <h3>Project 2</h3>
+          <p>
+            Another project description. This section is good for showing research code,
+            prototypes, or coursework that reflects your strengths.
+          </p>
+          <a href="https://github.com/dongw-netize" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Publications</h2>
+      <p>
+        You can list your publications, preprints, or ongoing research here.
+        If you do not have papers to show yet, you can temporarily write “Coming soon.”
+      </p>
+      <ul>
+        <li>Coming soon</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="two-column">
+        <div>
+          <h2>Education</h2>
+          <ul>
+            <li>PhD in Computer Science, University of Hawaii at Manoa</li>
+            <li>Your previous degree here</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Teaching / Service</h2>
+          <ul>
+            <li>Teaching Assistant, Java / Computer Science courses</li>
+            <li>Other academic service or mentoring</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <p>Email: your_email@example.com</p>
+      <p>GitHub: <a href="https://github.com/dongw-netize" target="_blank">github.com/dongw-netize</a></p>
+      <p>Location: Honolulu, Hawaii</p>
+    </section>
+
+    <footer>
+      © 2026 Wenkai Dong. Built with GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
