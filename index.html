@@ -42,6 +42,29 @@
       box-shadow: var(--shadow);
     }
 
+    .hero-content {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid white;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 260px;
+    }
+
     .hero h1 {
       margin: 0;
       font-size: 2.5rem;
@@ -201,28 +224,40 @@
       .section {
         padding: 22px;
       }
+
+      .profile-photo {
+        width: 140px;
+        height: 140px;
+      }
     }
   </style>
 </head>
 <body>
   <div class="container">
     <section class="hero">
-      <h1>Wenkai Dong</h1>
-      <p class="subtitle">
-        PhD Student in Computer Science · University of Hawaii at Manoa
-      </p>
-      <p class="intro">
-        I am a PhD student in Computer Science at the University of Hawaii at Manoa.
-        My research interests include vector databases, agent optimization, semantic query processing,
-        and LLM-based systems. I am broadly interested in building efficient and intelligent systems
-        for data management and AI workflows.
-      </p>
+      <div class="hero-content">
+        <img src="微信图片_20260324201406_32950_31.jpg" alt="Wenkai Dong" class="profile-photo" />
 
-      <div class="links">
-        <a class="button primary" href="https://github.com/dongw-netize" target="_blank">GitHub</a>
-        <a class="button" href="mailto:your_email@example.com">Email</a>
-        <a class="button" href="#">CV</a>
-        <a class="button" href="#">Google Scholar</a>
+        <div class="hero-text">
+          <h1>Wenkai Dong</h1>
+          <p class="subtitle">
+            PhD Student in Computer Science · University of Hawaii at Manoa
+          </p>
+          <p class="intro">
+            I am a PhD student in Computer Science at the University of Hawaii at Manoa.
+            My research interests include vector databases, agent optimization,
+            semantic query processing, and LLM-based systems. Previously, I earned
+            my M.S. in Electrical and Computer Engineering from the University of
+            Massachusetts Amherst.
+          </p>
+
+          <div class="links">
+            <a class="button primary" href="https://github.com/dongw-netize" target="_blank">GitHub</a>
+            <a class="button" href="mailto:dongw@hawaii.edu">Email</a>
+            <a class="button" href="#">CV</a>
+            <a class="button" href="#">Google Scholar</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -249,8 +284,8 @@
         <div class="project">
           <h3>Project 1</h3>
           <p>
-            A short description of your project. You can explain what problem it solves,
-            what methods it uses, and why it matters.
+            Add your project description here. You can describe the problem,
+            methods, and why the project matters.
           </p>
           <a href="https://github.com/dongw-netize" target="_blank">View on GitHub</a>
         </div>
@@ -258,8 +293,8 @@
         <div class="project">
           <h3>Project 2</h3>
           <p>
-            Another project description. This section is good for showing research code,
-            prototypes, or coursework that reflects your strengths.
+            Add another project here, such as research code, prototypes,
+            coursework, or system implementations.
           </p>
           <a href="https://github.com/dongw-netize" target="_blank">View on GitHub</a>
         </div>
@@ -270,7 +305,6 @@
       <h2>Publications</h2>
       <p>
         You can list your publications, preprints, or ongoing research here.
-        If you do not have papers to show yet, you can temporarily write “Coming soon.”
       </p>
       <ul>
         <li>Coming soon</li>
@@ -283,15 +317,16 @@
           <h2>Education</h2>
           <ul>
             <li>PhD in Computer Science, University of Hawaii at Manoa</li>
-            <li>Your previous degree here</li>
+            <li>M.S. in Electrical and Computer Engineering, University of Massachusetts Amherst</li>
           </ul>
         </div>
 
         <div>
-          <h2>Teaching / Service</h2>
+          <h2>Teaching</h2>
           <ul>
-            <li>Teaching Assistant, Java / Computer Science courses</li>
-            <li>Other academic service or mentoring</li>
+            <li>Teaching Assistant, Algorithms</li>
+            <li>Teaching Assistant, Machine Learning</li>
+            <li>Teaching Assistant, Java</li>
           </ul>
         </div>
       </div>
@@ -299,7 +334,7 @@
 
     <section class="section">
       <h2>Contact</h2>
-      <p>Email: your_email@example.com</p>
+      <p>Email: <a href="mailto:dongw@hawaii.edu">dongw@hawaii.edu</a></p>
       <p>GitHub: <a href="https://github.com/dongw-netize" target="_blank">github.com/dongw-netize</a></p>
       <p>Location: Honolulu, Hawaii</p>
     </section>
